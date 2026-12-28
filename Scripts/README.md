@@ -4,7 +4,7 @@ This folder contains scripts related to Microsoft Intune and Windows device mana
 
 | Folder | Description |
 | --- | --- |
-| [Disable-Fast-Startup](Disable-Fast-Startup/) | Disables Windows Fast Startup |
+| [Disable-Fast-Startup](Disable-Fast-Startup%20/) | Disables Windows Fast Startup |
 | [Remove-PreinstalledApps](Remove-PreinstalledApps/) | Removes preinstalled Windows apps |
 | [Set BitLocker startup PIN via Intune](Set%20BitLocker%20startup%20PIN%20via%20Intune/) | Sets a BitLocker startup PIN |
 | [auto-accept-the-Windows-SSO-permission-prompt](auto-accept-the-Windows-SSO-permission-prompt/) | Auto-accepts the Windows SSO permission prompt |
